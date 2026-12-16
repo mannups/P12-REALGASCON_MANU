@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding= "UTF-8"?>
+<rss version="2.0">
+    <channel> 
+
+        <title> PROCESADOR </title>
+        <link> https://mannups.github.io/P12-REALGASCON_MANU/ </link>
+        <description> </description>
+
+
+        <item> 
+            <title> ACTUALIZACION DEPLACA BASE</title>
+            <link>  https://mannups.github.io/P12-REALGASCON_MANU/#Procesador </link>
+            <guid isPermaLink="false"> PROCESADOR</guid>
+            <pubDate> Wed, 16 Dec 2026 21:10:00 +0100</pubDate>
+            <description> El procesador que he eleigo ha sido el ryzen 7 5800x, por 210€ que tiene actualmente es una opción mas que recomendado, lo único a tener en cuenta es que necesitas un disipador un poco potente </description> 
+            <enclosure url="" length="" type=""/>
+         </item> 
+
+        <item> 
+            <title> ACTUALIZACION DEL PROCESADOR</title>
+            <link>  https://mannups.github.io/P12-REALGASCON_MANU/#Procesador </link>
+            <guid isPermaLink="false"> PROCESADOR</guid>
+            <pubDate> Wed, 16 Dec 2026 21:10:00 +0100</pubDate>
+            <description> El procesador que he eleigo ha sido el ryzen 7 5800x, por 210€ que tiene actualmente es una opción mas que recomendado, lo único a tener en cuenta es que necesitas un disipador un poco potente </description> 
+            <enclosure url="" length="" type=""/>
+        </item> 
+
+        </channel>
+        </rss>
